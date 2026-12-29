@@ -2,7 +2,7 @@
 
 # Bane of Typhon
 
-An action role-playing game in the world of Greek myth, for Windows. Play alone, or with up to ten friends.
+An action role-playing game in the world of Greek myth, for Windows. Play alone, or with up to ten friends. Friends fight the same foes and can join their conversations: a quest you share counts for both.
 
 Seven callings to begin with, 157 quests, fifteen lands, eleven dungeons, an orchestral soundtrack of its own, levels 1 to 60, and at the end of the road the father of all monsters.
 

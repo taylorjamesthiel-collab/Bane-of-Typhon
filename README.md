@@ -4,11 +4,11 @@
 
 An action role-playing game in the world of Greek myth, for Windows. Play alone, or with up to ten friends.
 
-Seven callings, 152 quests, levels 1 to 60, and at the end of the road the father of all monsters.
+Seven callings to begin with, 157 quests, fifteen lands, eleven dungeons, an orchestral soundtrack of its own, levels 1 to 60, and at the end of the road the father of all monsters.
 
 ## Play
 
-**[Download the launcher](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/BaneOfTyphonLauncher.exe)**, and start it. It installs the game into `C:\Games\Bane of Typhon`, with a shortcut on your desktop (about 0.8 GB to download, 1.1 GB on the disk), and looks for a new version each time you start it. It never touches your heroes. To have the game somewhere else, press "Change Folder" before you install.
+**[Download the launcher](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/BaneOfTyphonLauncher.exe)**, and start it. It installs the game into `C:\Games\Bane of Typhon`, with a shortcut on your desktop (about 1.2 GB to download, 1.6 GB on the disk), and looks for a new version each time you start it. It never touches your heroes. To have the game somewhere else, press "Change Folder" before you install.
 
 Or take everything by hand: [Bane-of-Typhon.zip](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/Bane-of-Typhon.zip). Unzip it and start `BaneOfTyphonLauncher.exe`.
 
@@ -16,6 +16,16 @@ Windows may say that it does not know the program, because the game is new and h
 
 You need 64-bit Windows 10 or 11 and a graphics card with OpenGL 3.3.
 
+## The story
+
+Typhon, the father of all monsters, stirs under the mountain, and the sky over Attica has begun to turn red. The king sends for somebody who does not bow easily, not even to the gods. That is you.
+
+The road leads from the city of Palladia through forests, snow and burnt fields, over the sea to islands where the wind has a will of its own, and down to the throne of Hades. On the way you will learn that no weapon made by people has ever hurt the dragon. In a side street of Palladia lives an enchanter named Kalypta, who would like to know why.
+
+Outside the city nobody points the way. Quests, riddles and guilds have to be found.
+
+![Four of the lands](lands.jpg)
+![Heroes](heroes.jpg)
 ## What you see here
 
 This page holds the finished game only. The game is still growing, and new versions appear under [Releases](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases).

@@ -8,7 +8,7 @@ Seven callings, 152 quests, levels 1 to 60, and at the end of the road the fathe
 
 ## Play
 
-**[Download the launcher](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/BaneOfTyphonLauncher.exe)**, put it in a folder of your choice and start it. It installs the game (about 0.8 GB to download, 1.1 GB on the disk), and looks for a new version each time you start it. It never touches your heroes.
+**[Download the launcher](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/BaneOfTyphonLauncher.exe)**, put it in a folder of your choice and start it. It installs the game, with a shortcut on your desktop (about 0.8 GB to download, 1.1 GB on the disk), and looks for a new version each time you start it. It never touches your heroes.
 
 Or take everything by hand: [Bane-of-Typhon.zip](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/Bane-of-Typhon.zip). Unzip it and start `BaneOfTyphonLauncher.exe`.
 

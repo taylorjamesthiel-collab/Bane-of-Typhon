@@ -8,7 +8,7 @@ Seven callings to begin with, 157 quests, fifteen lands, eleven dungeons, an orc
 
 ## Play
 
-**[Download the launcher](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/BaneOfTyphonLauncher.exe)**, and start it. It installs the game into `C:\Games\Bane of Typhon`, with a shortcut on your desktop (about 1.2 GB to download, 1.6 GB on the disk), and looks for a new version each time you start it. It never touches your heroes. To have the game somewhere else, press "Change Folder" before you install.
+**[Download the launcher](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/BaneOfTyphonLauncher.exe)**, and start it. It installs the game into `C:\Games\Bane of Typhon`, with a shortcut on your desktop (about 1.5 GB to download, 1.6 GB on the disk), and looks for a new version each time you start it. It never touches your heroes. To have the game somewhere else, press "Change Folder" before you install.
 
 Or take everything by hand: [Bane-of-Typhon.zip](https://github.com/taylorjamesthiel-collab/Bane-of-Typhon/releases/latest/download/Bane-of-Typhon.zip). Unzip it and start `BaneOfTyphonLauncher.exe`.
 

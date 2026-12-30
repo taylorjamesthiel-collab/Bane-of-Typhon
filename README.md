@@ -24,6 +24,7 @@ The road leads from the city of Palladia through forests, snow and burnt fields,
 
 Outside the city nobody points the way. Quests, riddles and guilds have to be found.
 
+![Typhon in his hall](dragon.jpg)
 ![Four of the lands](lands.jpg)
 ![Heroes](heroes.jpg)
 ## What you see here

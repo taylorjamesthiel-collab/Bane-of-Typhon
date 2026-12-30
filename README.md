@@ -16,6 +16,8 @@ Windows may say that it does not know the program, because the game is new and h
 
 You need 64-bit Windows 10 or 11 and a graphics card with OpenGL 3.3.
 
+A new hero is made for one kind of world: single player, or multiplayer, where you host a game or join one. With the update of 30 December 2026 everybody begins with a new hero.
+
 ## The story
 
 Typhon, the father of all monsters, stirs under the mountain, and the sky over Attica has begun to turn red. The king sends for somebody who does not bow easily, not even to the gods. That is you.
@@ -24,6 +26,7 @@ The road leads from the city of Palladia through forests, snow and burnt fields,
 
 Outside the city nobody points the way. Quests, riddles and guilds have to be found.
 
+![The main menu](main_menu.jpg)
 ![Typhon in his hall](dragon.jpg)
 ![Four of the lands](lands.jpg)
 ![Heroes](heroes.jpg)
